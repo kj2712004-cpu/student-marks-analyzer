@@ -1,7 +1,7 @@
 import csv
 import os
 
-name = input("Enter student name: ")
+name = input("Enter student full name: ")
 subjects = ["Python", "Database", "Maths", "English", "Computer" ]
 marks = []
 for subject in subjects:
@@ -40,7 +40,7 @@ with open(file_name, mode='a', newline='') as file:
         "Grade", 
         "Result"])
 
-    writer.writerow([
+    wrSiter.writerow([
         name, 
         total, 
         average, 
